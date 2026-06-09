@@ -13,7 +13,7 @@
     <meta property="og:description" content="Onde o tempo silencia e a sua beleza é celebrada como uma autêntica obra de arte. Conheça nossos rituais exclusivos e agende seu horário online.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://lordsalao.com.br">
-    <meta property="og:image" content="./salao_interno.jpg">
+    <meta property="og:image" content="https://syrilight.github.io/lord-sal-o-/salao_interno.jpg">
     <meta property="og:image:alt" content="Espaço Concept Lord Salão">
     <meta property="og:site_name" content="Lord Salão de Beleza">
     <meta property="og:locale" content="pt_BR">
@@ -21,7 +21,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Lord Salão - Central de Beleza & Rituais Exclusivos">
     <meta name="twitter:description" content="Onde o tempo silencia e a sua beleza é celebrada como uma autêntica obra de arte. Conheça nossos rituais exclusivos e agende seu horário online.">
-    <meta name="twitter:image" content="./salao_interno.jpg">
+    <meta name="twitter:image" content="https://syrilight.github.io/lord-sal-o-/salao_interno.jpg">
     <!-- Chosen Palette: Warm Light Luxury (Base Off-White #FFF2E6, Bordô Oficial #660029, Bordô Escuro #460016, Detalhes em Dourado #EDC69F, Texto em Preto #151515) -->
     <!-- Application Structure Plan: O portal segue o Manual de Identidade Visual 2026, adotando 70% de base clara em Off-White (#FFF2E6) para garantir legibilidade impecável e conforto visual. Respeitamos a diretriz dos 'Portais' usando seções de entrada (Hero) e saída (Footer) no Bordô Escuro (#460016). Os textos secundários foram ajustados para alto contraste, eliminando tons apagados e aplicando tipografia nobre com espaçamento generoso. -->
     <!-- Visualization & Content Choices: 
@@ -284,7 +284,7 @@
     </section>
 
     <!-- THE CONCEPT TRILOGY (Transition to Light Theme - Off White #FFF2E6 - Deep Black Text for Readability) -->
-    <section id="experiencia" class="py-28 md:py-36 px-6 bg-lord-off-white border-y border-lord-dourado/20 relative z-10 animate-fade">
+    <section id="experiencia" class="py-28 md:py-36 px-6 bg-lord-off-white border-y border-lord-dourado/20 relative z-10 animate-fade scroll-mt-24">
         <div class="max-w-7xl mx-auto">
             <div class="text-center max-w-2xl mx-auto mb-20 space-y-4">
                 <span class="text-xs uppercase tracking-[6px] text-lord-bordo font-bold">O Manifesto da Experiência</span>
@@ -332,7 +332,7 @@
     </section>
 
     <!-- MENU INTEGRAL DE SERVIÇOS (Quiet Luxury - No Prices - Highly Legible Content) -->
-    <section id="menu-servicos" class="py-28 md:py-36 px-6 relative z-10 bg-lord-bege-claro">
+    <section id="menu-servicos" class="py-28 md:py-36 px-6 relative z-10 bg-lord-bege-claro scroll-mt-24">
         <div class="max-w-7xl mx-auto">
             <div class="text-center max-w-2xl mx-auto mb-20 space-y-4">
                 <span class="text-xs uppercase tracking-[6px] text-lord-bordo font-bold">O Nosso Menu Completo</span>
@@ -498,7 +498,7 @@
     </section>
 
     <!-- INTERACTIVE DIAGNOSTIC / QUIZ (Base Off-White - Highly Readable) -->
-    <section id="diagnostico" class="py-28 md:py-36 px-6 bg-lord-off-white z-10 relative">
+    <section id="diagnostico" class="py-28 md:py-36 px-6 bg-lord-off-white z-10 relative scroll-mt-24">
         <div class="max-w-4xl mx-auto">
             <div class="glass-card-light rounded-lg p-8 md:p-14 border border-lord-bordo/10 shadow-2xl relative overflow-hidden">
                 <div class="absolute top-0 right-0 w-80 h-80 bg-lord-bege-claro rounded-full blur-3xl z-0 pointer-events-none"></div>
@@ -612,7 +612,7 @@
     </section>
 
     <!-- BOOKING FLOW / CENTRAL DE RESERVAS (Bege Claro #FFDFD5 Backdrop - High Contrast Texts) -->
-    <section id="central-agendamento" class="py-28 md:py-36 px-6 bg-lord-bege-claro z-10 relative">
+    <section id="central-agendamento" class="py-28 md:py-36 px-6 bg-lord-bege-claro z-10 relative scroll-mt-24">
         <div class="max-w-6xl mx-auto">
             <div class="text-center max-w-2xl mx-auto mb-20 space-y-4">
                 <span class="text-xs uppercase tracking-[6px] text-lord-bordo font-bold">Central de Reservas</span>
@@ -1248,6 +1248,9 @@
             document.getElementById('prev-btn').classList.toggle('hidden', currentStep === 1);
             document.getElementById('next-btn').classList.toggle('hidden', currentStep === totalSteps);
             document.getElementById('submit-btn').classList.toggle('hidden', currentStep !== totalSteps);
+
+            // Scroll smoothly to the top of the booking section when changing steps
+            document.getElementById('central-agendamento').scrollIntoView({ behavior: 'smooth' });
         }
 
         function updateProgressDots() {
