@@ -4,6 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lord Salão - Central de Beleza & Rituais Exclusivos</title>
+
+    <!-- Open Graph / SEO Metadata -->
+    <meta name="description" content="Lord Salão de Beleza - Onde o tempo silencia e a sua beleza é celebrada como uma autêntica obra de arte no coração de Brasília.">
+    <meta name="keywords" content="Lord Salão, Salão de Beleza Brasília, rituais capilares, visagismo, maquiagem social, podologia Brasília">
+    <meta name="author" content="Lord Salão - Grupo Lord Perfumaria">
+    <meta property="og:title" content="Lord Salão - Central de Beleza & Rituais Exclusivos">
+    <meta property="og:description" content="Onde o tempo silencia e a sua beleza é celebrada como uma autêntica obra de arte. Conheça nossos rituais exclusivos e agende seu horário online.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://lordsalao.com.br">
+    <meta property="og:image" content="./salao_interno.jpg">
+    <meta property="og:image:alt" content="Espaço Concept Lord Salão">
+    <meta property="og:site_name" content="Lord Salão de Beleza">
+    <meta property="og:locale" content="pt_BR">
+    <!-- Twitter Card metadata -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Lord Salão - Central de Beleza & Rituais Exclusivos">
+    <meta name="twitter:description" content="Onde o tempo silencia e a sua beleza é celebrada como uma autêntica obra de arte. Conheça nossos rituais exclusivos e agende seu horário online.">
+    <meta name="twitter:image" content="./salao_interno.jpg">
     <!-- Chosen Palette: Warm Light Luxury (Base Off-White #FFF2E6, Bordô Oficial #660029, Bordô Escuro #460016, Detalhes em Dourado #EDC69F, Texto em Preto #151515) -->
     <!-- Application Structure Plan: O portal segue o Manual de Identidade Visual 2026, adotando 70% de base clara em Off-White (#FFF2E6) para garantir legibilidade impecável e conforto visual. Respeitamos a diretriz dos 'Portais' usando seções de entrada (Hero) e saída (Footer) no Bordô Escuro (#460016). Os textos secundários foram ajustados para alto contraste, eliminando tons apagados e aplicando tipografia nobre com espaçamento generoso. -->
     <!-- Visualization & Content Choices: 
@@ -129,6 +147,21 @@
             transition-property: all;
             transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1) !important;
             transition-duration: 350ms !important;
+        }
+
+        /* Custom premium styling for the date picker input */
+        input[type="date"]::-webkit-calendar-picker-indicator {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            width: auto;
+            height: auto;
+            color: transparent;
+            background: transparent;
+            cursor: pointer;
+            z-index: 10;
         }
     </style>
 </head>
@@ -619,13 +652,13 @@
                                 <input type="radio" name="service" value="despertar-brilho" class="peer sr-only" required onclick="updateServiceSelect('Cabelo: O Despertar do Brilho (Kérastase)', 'despertar-brilho')">
                                 <div class="p-6 bg-white border border-lord-bordo/15 rounded-lg hover:border-lord-bordo peer-checked:border-lord-bordo peer-checked:bg-lord-bordo/5 hover:-translate-y-1 transition-all duration-300 h-full flex flex-col justify-between shadow-sm">
                                     <div>
-                                        <div class="flex justify-between items-center mb-3">
+                                        <div class="flex flex-col sm:flex-row sm:items-center justify-between items-start gap-2 mb-3">
                                             <span class="font-serif text-lg text-lord-bordo uppercase tracking-wide">O Despertar do Brilho</span>
-                                            <span class="text-[9px] font-bold uppercase tracking-widest text-lord-dourado bg-lord-bordo px-3 py-1">Cabelos</span>
+                                            <span class="text-[9px] font-bold uppercase tracking-widest text-lord-dourado bg-lord-bordo px-3 py-1 shrink-0">Cabelos</span>
                                         </div>
                                         <p class="text-xs text-lord-preto leading-[1.7] mb-4">Tratamento sensorial capilar profundo focado em devolver luminosidade às mechas.</p>
                                     </div>
-                                    <div class="flex justify-between items-center pt-4 border-t border-lord-bordo/10">
+                                    <div class="flex flex-col sm:flex-row sm:items-center justify-between items-start gap-2 pt-4 border-t border-lord-bordo/10">
                                         <span class="text-[10px] text-lord-bordo font-bold uppercase tracking-wider">Por Kérastase</span>
                                         <span class="text-xs uppercase tracking-wider text-lord-bordo font-bold">Atendimento Exclusivo</span>
                                     </div>
@@ -637,13 +670,13 @@
                                 <input type="radio" name="service" value="makeup-festa" class="peer sr-only" onclick="updateServiceSelect('Maquiagem Social de Festa', 'makeup-festa')">
                                 <div class="p-6 bg-white border border-lord-bordo/15 rounded-lg hover:border-lord-bordo peer-checked:border-lord-bordo peer-checked:bg-lord-bordo/5 hover:-translate-y-1 transition-all duration-300 h-full flex flex-col justify-between shadow-sm">
                                     <div>
-                                        <div class="flex justify-between items-center mb-3">
+                                        <div class="flex flex-col sm:flex-row sm:items-center justify-between items-start gap-2 mb-3">
                                             <span class="font-serif text-lg text-lord-bordo uppercase tracking-wide">Maquiagem Social</span>
-                                            <span class="text-[9px] font-bold uppercase tracking-widest text-lord-dourado bg-lord-bordo px-3 py-1">Produção</span>
+                                            <span class="text-[9px] font-bold uppercase tracking-widest text-lord-dourado bg-lord-bordo px-3 py-1 shrink-0">Produção</span>
                                         </div>
                                         <p class="text-xs text-lord-preto leading-[1.7] mb-4">Produção facial e técnica completa para casamentos, jantares e eventos exclusivos na capital.</p>
                                     </div>
-                                    <div class="flex justify-between items-center pt-4 border-t border-lord-bordo/10">
+                                    <div class="flex flex-col sm:flex-row sm:items-center justify-between items-start gap-2 pt-4 border-t border-lord-bordo/10">
                                         <span class="text-[10px] text-lord-bordo font-bold uppercase tracking-wider">Cílios Premium Inclusos</span>
                                         <span class="text-xs uppercase tracking-wider text-lord-bordo font-bold">Sob Medida</span>
                                     </div>
@@ -655,13 +688,13 @@
                                 <input type="radio" name="service" value="micro-colageno" class="peer sr-only" onclick="updateServiceSelect('Estética: Microagulhamento Regenerativo', 'micro-colageno')">
                                 <div class="p-6 bg-white border border-lord-bordo/15 rounded-lg hover:border-lord-bordo peer-checked:border-lord-bordo peer-checked:bg-lord-bordo/5 hover:-translate-y-1 transition-all duration-300 h-full flex flex-col justify-between shadow-sm">
                                     <div>
-                                        <div class="flex justify-between items-center mb-3">
+                                        <div class="flex flex-col sm:flex-row sm:items-center justify-between items-start gap-2 mb-3">
                                             <span class="font-serif text-lg text-lord-bordo uppercase tracking-wide">Microagulhamento Facial</span>
-                                            <span class="text-[9px] font-bold uppercase tracking-widest text-lord-dourado bg-lord-bordo px-3 py-1">Estética</span>
+                                            <span class="text-[9px] font-bold uppercase tracking-widest text-lord-dourado bg-lord-bordo px-3 py-1 shrink-0">Estética</span>
                                         </div>
                                         <p class="text-xs text-lord-preto leading-[1.7] mb-4">Procedimento dermatológico indutor de colágeno, refinando a derme de maneira suave.</p>
                                     </div>
-                                    <div class="flex justify-between items-center pt-4 border-t border-lord-bordo/10">
+                                    <div class="flex flex-col sm:flex-row sm:items-center justify-between items-start gap-2 pt-4 border-t border-lord-bordo/10">
                                         <span class="text-[10px] text-lord-bordo font-bold uppercase tracking-wider">Selo Cida Taguatinga</span>
                                         <span class="text-xs uppercase tracking-wider text-lord-bordo font-bold">Sob Consulta</span>
                                     </div>
@@ -673,13 +706,13 @@
                                 <input type="radio" name="service" value="design-sobrancelha" class="peer sr-only" onclick="updateServiceSelect('Sobrancelha: Design Arqueado Clássico', 'design-sobrancelha')">
                                 <div class="p-6 bg-white border border-lord-bordo/15 rounded-lg hover:border-lord-bordo peer-checked:border-lord-bordo peer-checked:bg-lord-bordo/5 hover:-translate-y-1 transition-all duration-300 h-full flex flex-col justify-between shadow-sm">
                                     <div>
-                                        <div class="flex justify-between items-center mb-3">
+                                        <div class="flex flex-col sm:flex-row sm:items-center justify-between items-start gap-2 mb-3">
                                             <span class="font-serif text-lg text-lord-bordo uppercase tracking-wide">Design de Sobrancelha</span>
-                                            <span class="text-[9px] font-bold uppercase tracking-widest text-lord-dourado bg-lord-bordo px-3 py-1">Olhar</span>
+                                            <span class="text-[9px] font-bold uppercase tracking-widest text-lord-dourado bg-lord-bordo px-3 py-1 shrink-0">Olhar</span>
                                         </div>
                                         <p class="text-xs text-lord-preto leading-[1.7] mb-4">Mapeamento que emoldura e equilibra seu olhar sob os critérios do visagismo.</p>
                                     </div>
-                                    <div class="flex justify-between items-center pt-4 border-t border-lord-bordo/10">
+                                    <div class="flex flex-col sm:flex-row sm:items-center justify-between items-start gap-2 pt-4 border-t border-lord-bordo/10">
                                         <span class="text-[10px] text-lord-bordo font-bold uppercase tracking-wider">Visagismo Facial</span>
                                         <span class="text-xs uppercase tracking-wider text-lord-bordo font-bold">Atendimento Dedicado</span>
                                     </div>
@@ -691,13 +724,13 @@
                                 <input type="radio" name="service" value="unhas-fibra" class="peer sr-only" onclick="updateServiceSelect('Unhas: Fibra de Vidro Decorada', 'unhas-fibra')">
                                 <div class="p-6 bg-white border border-lord-bordo/15 rounded-lg hover:border-lord-bordo peer-checked:border-lord-bordo peer-checked:bg-lord-bordo/5 hover:-translate-y-1 transition-all duration-300 h-full flex flex-col justify-between shadow-sm">
                                     <div>
-                                        <div class="flex justify-between items-center mb-3">
+                                        <div class="flex flex-col sm:flex-row sm:items-center justify-between items-start gap-2 mb-3">
                                             <span class="font-serif text-lg text-lord-bordo uppercase tracking-wide">Fibra de Vidro Decorada</span>
-                                            <span class="text-[9px] font-bold uppercase tracking-widest text-lord-dourado bg-lord-bordo px-3 py-1">Unhas</span>
+                                            <span class="text-[9px] font-bold uppercase tracking-widest text-lord-dourado bg-lord-bordo px-3 py-1 shrink-0">Unhas</span>
                                         </div>
                                         <p class="text-xs text-lord-preto leading-[1.7] mb-4">Alongamento com as melhores designer do DF, garantindo aspeto ultra sutil e elegante.</p>
                                     </div>
-                                    <div class="flex justify-between items-center pt-4 border-t border-lord-bordo/10">
+                                    <div class="flex flex-col sm:flex-row sm:items-center justify-between items-start gap-2 pt-4 border-t border-lord-bordo/10">
                                         <span class="text-[10px] text-lord-bordo font-bold uppercase tracking-wider">Durabilidade estendida</span>
                                         <span class="text-xs uppercase tracking-wider text-lord-bordo font-bold">Selo de Qualidade</span>
                                     </div>
@@ -709,13 +742,13 @@
                                 <input type="radio" name="service" value="depil-linha" class="peer sr-only" onclick="updateServiceSelect('Depilação Facial com Linha Egípcia', 'depil-linha')">
                                 <div class="p-6 bg-white border border-lord-bordo/15 rounded-lg hover:border-lord-bordo peer-checked:border-lord-bordo peer-checked:bg-lord-bordo/5 hover:-translate-y-1 transition-all duration-300 h-full flex flex-col justify-between shadow-sm">
                                     <div>
-                                        <div class="flex justify-between items-center mb-3">
+                                        <div class="flex flex-col sm:flex-row sm:items-center justify-between items-start gap-2 mb-3">
                                             <span class="font-serif text-lg text-lord-bordo uppercase tracking-wide">Linha Egípcia Facial</span>
-                                            <span class="text-[9px] font-bold uppercase tracking-widest text-lord-dourado bg-lord-bordo px-3 py-1">Depilação</span>
+                                            <span class="text-[9px] font-bold uppercase tracking-widest text-lord-dourado bg-lord-bordo px-3 py-1 shrink-0">Depilação</span>
                                         </div>
                                         <p class="text-xs text-lord-preto leading-[1.7] mb-4">Eliminação precisa de pelos da face por meio de linha orgânica hipoalergênica.</p>
                                     </div>
-                                    <div class="flex justify-between items-center pt-4 border-t border-lord-bordo/10">
+                                    <div class="flex flex-col sm:flex-row sm:items-center justify-between items-start gap-2 pt-4 border-t border-lord-bordo/10">
                                         <span class="text-[10px] text-lord-bordo font-bold uppercase tracking-wider">Dermatologicamente seguro</span>
                                         <span class="text-xs uppercase tracking-wider text-lord-bordo font-bold">Cuidado Delicado</span>
                                     </div>
@@ -871,7 +904,12 @@
                             <!-- Date Select -->
                             <div class="space-y-3">
                                 <label class="block text-xs uppercase tracking-widest text-lord-bordo font-bold">Data do Atendimento</label>
-                                <input type="date" name="date" required onchange="updateDateSelect(this.value)" class="w-full bg-white border border-lord-bordo/15 focus:border-lord-bordo px-4 py-3 rounded-lg text-lord-preto outline-none font-sans text-sm transition-all focus:ring-1 focus:ring-lord-bordo font-semibold">
+                                <div class="relative w-full">
+                                    <input type="date" name="date" required onchange="updateDateSelect(this.value)" class="w-full bg-white border border-lord-bordo/15 focus:border-lord-bordo pl-12 pr-4 py-3 rounded-lg text-lord-preto outline-none font-sans text-sm transition-all focus:ring-1 focus:ring-lord-bordo font-semibold cursor-pointer">
+                                    <div class="absolute left-4 top-1/2 -translate-y-1/2 text-lord-bordo pointer-events-none z-0">
+                                        <i class="fa-regular fa-calendar-days text-base"></i>
+                                    </div>
+                                </div>
                             </div>
 
                             <!-- Time Select -->
@@ -919,7 +957,7 @@
                             <div class="space-y-4">
                                 <div class="space-y-1">
                                     <label class="block text-xs uppercase tracking-widest text-lord-bordo font-bold">Nome Completo</label>
-                                    <input type="text" name="client_name" required placeholder="Como gostaria de ser chamada?" class="w-full bg-white border border-lord-bordo/15 focus:border-lord-bordo px-4 py-3 rounded-lg text-lord-preto outline-none text-sm font-semibold transition-all focus:ring-1 focus:ring-lord-bordo">
+                                    <input type="text" name="client_name" required placeholder="Como prefere que te chame?" class="w-full bg-white border border-lord-bordo/15 focus:border-lord-bordo px-4 py-3 rounded-lg text-lord-preto outline-none text-sm font-semibold transition-all focus:ring-1 focus:ring-lord-bordo">
                                 </div>
                                 <div class="space-y-1">
                                     <label class="block text-xs uppercase tracking-widest text-lord-bordo font-bold">WhatsApp de Contato</label>
